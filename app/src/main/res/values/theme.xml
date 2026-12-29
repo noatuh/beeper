@@ -1,0 +1,11 @@
+<resources>
+    <color name="case_black">#191A19</color>
+    <style name="Beeper" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/case_black</item>
+        <item name="android:colorAccent">#FF833B</item>
+        <item name="android:statusBarColor">@color/case_black</item>
+        <item name="android:navigationBarColor">@color/case_black</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>

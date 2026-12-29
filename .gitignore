@@ -1,0 +1,44 @@
+# Private signing material created by package.ps1
+.signing/
+*.p12
+*.pfx
+*.dpapi
+*.jks
+*.keystore
+key.properties
+keystore.properties
+signing.properties
+
+# Machine-specific SDK paths and local secrets
+local.properties
+secrets.properties
+.env
+.env.*
+!.env.example
+
+# Gradle and Android build output. Keep gradle/wrapper/ in Git.
+.gradle/
+.kotlin/
+build/
+.cxx/
+.externalNativeBuild/
+*.apk
+*.apk.idsig
+*.apks
+*.aab
+
+# Local emulator, test captures and diagnostics
+.device/
+.test-output/
+captures/
+*.hprof
+*.log
+
+# Android Studio and desktop metadata
+.idea/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,7 @@
+# Keep the Gradle launchers usable across platforms.
+/gradlew text eol=lf
+/gradlew.bat text eol=crlf
+
+*.jar binary
+*.png binary
+*.wav binary
